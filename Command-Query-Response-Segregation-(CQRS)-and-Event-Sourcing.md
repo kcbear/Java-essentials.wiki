@@ -9,14 +9,10 @@ a log of every state change the system makes, held immutably, which in turn lead
 
 ***
 
+Use case: OrderRequest (Command)
+1. Actor:Receiver write OrderRequestEvent to messaging/datastore
+2. Actor:Validator read OrderRequestEvent from messaging/datastore
+3. Actor:Validator validate OrderRequestEvent and write OrderValidatedEvent to messaging/datastore
 
-
-
-Use case: OrderRequest
-Actor:Receiver write OrderRequestEvent to messaging/datastore
-Actor:Validator read OrderRequestEvent from messaging/datastore
-Actor:Validator validate OrderRequestEvent and write OrderValidatedEvent to messaging/datastore
-
-
-Use case: Query
-OrderView read OrderValidatedEvent from messaging/datastore
+Use case: Query (Query)
+1. OrderView read OrderValidatedEvent from messaging/datastore
