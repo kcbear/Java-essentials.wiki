@@ -4,12 +4,9 @@ a log of every state change the system makes, held immutably, which in turn lead
 
 1. In contrast to an update-in-place persistence model like CRUD (create, read, update, delete), the validated order is represented as an entirely new event, being appended to the log rather than overwriting the existing order
  
-
-
-
 ***
 
-Use case: OrderRequest (Command)
+Use case: OrderRequest (Command Sourcing record input)
 1. Actor:Receiver write OrderRequestEvent to messaging/datastore
 2. Actor:Validator read OrderRequestEvent from messaging/datastore
 3. Actor:Validator validate OrderRequestEvent and write OrderValidatedEvent to messaging/datastore
