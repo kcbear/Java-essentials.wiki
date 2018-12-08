@@ -8,6 +8,7 @@ a log of every state change the system makes, held immutably, which in turn lead
  
 2. Command Sourcing === replay from original commands
 3. Event Sourcing === rederives the service’s current state from just the post-processed events in the log
+4. Materialized views are used as a performance optimization so, instead of a query being computed when a user needs data, the query is precomputed and stored
 
 
 ***
