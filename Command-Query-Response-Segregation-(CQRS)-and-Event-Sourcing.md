@@ -18,3 +18,11 @@ Use case: OrderRequest
 
 Use case: Query (Query)
 1. OrderView read OrderValidatedEvent from messaging/datastore
+
+***
+Command/known issue:
+1. Immediately write data is unable to read.
+Ans: “Collapsing CQRS with a Blocking Read”, there are strategies for addressing this problem
+
+
+
