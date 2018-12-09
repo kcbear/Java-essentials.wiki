@@ -1,7 +1,14 @@
-Terminology:
-Command Query Response Segregation (CQRS) and Event Sourcing:
+Design principle/rules:
+
+1. Command Query Response Segregation (CQRS) and Event Sourcing:
 a log of every state change the system makes, held immutably, which in turn leads to two related patterns, Command Query Response Segregation (CQRS) and Event Sourcing, designed to help systems scale and be less prone to corruption.
 
+2. journal the whole fact as it arrived.
+
+
+***
+
+Terminology:
 **CQRS (Command Query Responsibility Segregation) separates the write path from the read path and links them with an asynchronous channel**
 
 1. In contrast to an update-in-place persistence model like CRUD (create, read, update, delete), the validated order is represented as an entirely new event, being appended to the log rather than overwriting the existing order
@@ -9,7 +16,7 @@ a log of every state change the system makes, held immutably, which in turn lead
 2. Command Sourcing === replay from original commands
 3. Event Sourcing === rederives the service’s current state from just the post-processed events in the log
 4. Materialized views are used as a performance optimization so, instead of a query being computed when a user needs data, the query is precomputed and stored
-
+5. Aggregate(root): a wrapping entity of your event of domain model. e.g. an Order is an aggregate of a set of line items.
 
 ***
 Use case: OrderRequest
