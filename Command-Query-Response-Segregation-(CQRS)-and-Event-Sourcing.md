@@ -20,6 +20,8 @@ Terminology:
 4. Materialized views are used as a performance optimization so, instead of a query being computed when a user needs data, the query is precomputed and stored
 5. Aggregate(root): a wrapping entity of your event of domain model. e.g. an Order is an aggregate of a set of line items.
 
+6. write-ahead logging:  providing atomicity and durability (two of the ACID properties) in database systems. The changes are first recorded in the log, which must be written to a stable storage before converted unto a disk.
+
 ***
 Use case: OrderRequest
 1. Actor:Receiver write OrderRequestEvent to messaging/datastore
