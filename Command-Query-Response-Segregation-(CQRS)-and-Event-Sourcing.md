@@ -6,7 +6,7 @@ a log of every state change the system makes, held immutably, which in turn lead
 2. journal the whole fact as it arrived.
 3. Do not break events up into subevents
 4. the rule of thumb is record exactly what you receive, immutably.
-
+5. CDC support in Kafka Connect
 
 ***
 
@@ -21,6 +21,8 @@ Terminology:
 5. Aggregate(root): a wrapping entity of your event of domain model. e.g. an Order is an aggregate of a set of line items.
 
 6. write-ahead logging:  providing atomicity and durability (two of the ACID properties) in database systems. The changes are first recorded in the log, which must be written to a stable storage before converted unto a disk.
+
+7. CDC makes use of a native “eventing” interface it is (a) very efficient, as the connector is monitoring a file or being triggered directly when changes occur, rather than issuing queries through the database’s main API, and (b) very accurate, as issuing queries through the database’s main API will often create an opportunity for operations to be missed if several arrive, for the same row, within a polling period.
 
 ***
 Use case: OrderRequest
