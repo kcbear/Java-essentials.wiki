@@ -6,7 +6,7 @@ a log of every state change the system makes, held immutably, which in turn lead
 2. journal the whole fact as it arrived.
 3. Do not break events up into subevents
 4. the rule of thumb is record exactly what you receive, immutably.
-5. CDC support in Kafka Connect
+5. Writing Through a Database into a Kafka Topic with Kafka Connect. CDC support in Kafka Connect
 
 ***
 
