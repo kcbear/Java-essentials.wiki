@@ -4,6 +4,7 @@ Design principle/rules:
 a log of every state change the system makes, held immutably, which in turn leads to two related patterns, Command Query Response Segregation (CQRS) and Event Sourcing, designed to help systems scale and be less prone to corruption.
 
 2. journal the whole fact as it arrived.
+3. the rule of thumb is record exactly what you receive, immutably.
 
 
 ***
@@ -32,5 +33,9 @@ Command/known issue:
 1. Immediately write data is unable to read.
 Ans: “Collapsing CQRS with a Blocking Read”, there are strategies for addressing this problem
 
-
+2. Avoid reading from data store to form another aggregate when only receive a single event without the previous aggregate details.
+Ans: 
+i. You are not recording the actual event. 
+ii. Erodes performance benefits of CQRS as looking up the data store. 
+iii. Best way is to record what you received. new aggregation is done on READ  
 
