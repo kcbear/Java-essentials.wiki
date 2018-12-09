@@ -31,11 +31,18 @@ Use case: Query (Query)
 ***
 Command/known issue:
 1. Immediately write data is unable to read.
-Ans: “Collapsing CQRS with a Blocking Read”, there are strategies for addressing this problem
+
+Ans: 
+
+“Collapsing CQRS with a Blocking Read”, there are strategies for addressing this problem
 
 2. Avoid reading from data store to form another aggregate when only receive a single event without the previous aggregate details.
+
 Ans: 
+
 i. You are not recording the actual event. 
+
 ii. Erodes performance benefits of CQRS as looking up the data store. 
+
 iii. Best way is to record what you received. new aggregation is done on READ  
 
