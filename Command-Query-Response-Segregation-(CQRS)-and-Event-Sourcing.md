@@ -7,7 +7,8 @@ a log of every state change the system makes, held immutably, which in turn lead
 3. Do not break events up into subevents
 4. the rule of thumb is record exactly what you receive, immutably.
 5. Writing Through a Database into a Kafka Topic with Kafka Connect. CDC support in Kafka Connect
-
+6. Query a Read-Optimized View/MemoryImage/Precomputed Cache
+7. event-sourced view (which applied your query criteria) === projection
 ***
 
 Terminology:
