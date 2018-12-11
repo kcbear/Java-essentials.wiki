@@ -1,3 +1,18 @@
++:
+
+1. very loosely coupled parallel style which provides excellent horizontal scalability and resilience to systems failure.
+
+2. easy to serialize the events to make an Audit Log. Events are replay-able
+
+-:
+
+1. The reader systems are liable to be out of sync with the master (and each other) due to differences in timing with event propagation.
+
+2. Packaging up every change to an application as an event is an interface style that not everyone is comfortable with
+
+***
+
+
 Design principle/rules:
 
 1. Command Query Response Segregation (CQRS) and Event Sourcing:
