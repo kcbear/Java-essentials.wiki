@@ -19,7 +19,7 @@ Terminology:
 2. Command Sourcing === replay from original commands
 3. Event Sourcing === rederives the service’s current state from just the post-processed events in the log
 4. Materialized views are used as a performance optimization so, instead of a query being computed when a user needs data, the query is precomputed and stored
-5. Aggregate(root): a wrapping entity of your event of domain model. e.g. an Order is an aggregate of a set of line items. domain-driven-design (DDD) concept that fits well within event sourcing. To put it as briefly as possible: you apply a command to an aggregate which then produces one or more events.
+5. **Aggregate**(root): a wrapping entity of your event of domain model. e.g. an Order is an aggregate of a set of line items. domain-driven-design (DDD) concept that fits well within event sourcing. **To put it as briefly as possible: you apply a command to an aggregate which then produces one or more events.**
 
 6. write-ahead logging:  providing atomicity and durability (two of the ACID properties) in database systems. The changes are first recorded in the log, which must be written to a stable storage before converted unto a disk.
 
