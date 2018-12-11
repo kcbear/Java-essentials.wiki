@@ -10,6 +10,7 @@ a log of every state change the system makes, held immutably, which in turn lead
 6. Query a Read-Optimized View/MemoryImage/Precomputed Cache
 7. event-sourced view (which applied your query criteria) === projection, data is sourced directly from the log and can be regenerated at any time.
 ***
+8. Event Sourcing is the foundation for Parallel Models or Retroactive Events.
 
 Terminology:
 **CQRS (Command Query Responsibility Segregation) separates the write path from the read path and links them with an asynchronous channel**
