@@ -4,6 +4,8 @@
 
 2. easy to serialize the events to make an Audit Log. Events are replay-able
 
+3. two narrowly focused models, one for updates and another for queries
+
 -:
 
 1. The reader systems are liable to be out of sync with the master (and each other) due to differences in timing with event propagation.
