@@ -29,6 +29,11 @@ a log of every state change the system makes, held immutably, which in turn lead
 ***
 8. Event Sourcing is the foundation for Parallel Models or Retroactive Events.
 
+9. An aggregate consists of one or more entities along with their associated value objects. 
+* processCommand: Command -> Seq<Events>
+* applyEvent: Event -> Aggregate<?>
+
+
 Terminology:
 **CQRS (Command Query Responsibility Segregation) separates the write path from the read path and links them with an asynchronous channel**
 
