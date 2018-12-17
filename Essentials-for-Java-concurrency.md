@@ -14,7 +14,7 @@ two or more threads are waiting for each other to release the resource they need
 
 ## volatile:
 
-will not be stored in the local cache of a thread. Instead, each thread will access the variable in the main memory 
+will not be stored in the local cache of a thread. Instead, each thread will access the variable in the main memory. volatile modifier performs no mutual exclusion, it guarantees that any thread that reads the field will see the most recently written value. volatile provides only the communication effects of synchronization
 
 ## thread safety:
 One is execution control, and the other one is memory visibility. 
@@ -22,6 +22,10 @@ One is execution control, and the other one is memory visibility.
 ## long and double  "Nonatomic 64-bit operations."
 in Java 64-bit, long and double values were treated as two 32-bit values. a 64-bit write operation is basically performed as two separate 32-bit operation
 
+## liveness(deadlock) and safety failure(wrong result)
+It is not sufficient to synchronize only the write method! Synchronization is not guaranteed to work unless both read and write operations are synchronized. Not only does synchronization prevent threads from observing an object in an inconsistent state, but it ensures that each thread entering a synchronized method or block sees the effects of all previous modifications that were guarded by the same lock
+
+## communication effects OR mutual exclusion (atomicity)?
 
 ***
 
