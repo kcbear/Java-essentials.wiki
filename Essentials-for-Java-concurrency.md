@@ -16,6 +16,10 @@ two or more threads are waiting for each other to release the resource they need
 
 will not be stored in the local cache of a thread. Instead, each thread will access the variable in the main memory 
 
+## thread safety:
+One is execution control, and the other one is memory visibility. 
+
+
 ***
 
 from Programming in Scala (Martin Odersky)
