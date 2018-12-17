@@ -7,10 +7,14 @@ two or more threads are waiting for each other to release the resource they need
 2. VisualVM on thread dump
 
 ## Avoid Deadlock:
-
-1. Avoid acquiring more than one lock at a time
-2. Shrink synchronized blocks to avoid multiple locking
-3. Use an ordering to acquire locks in a fixed sequence
+1. confine mutable data to a single thread
+2. Avoid acquiring more than one lock at a time
+3. Shrink synchronized blocks to avoid multiple locking
+4. Use an ordering to acquire locks in a fixed sequence
+5. safely publish an object reference: 
+* you can store it in a static field as part of class initialization; 
+* you can store it in a volatile field, a final field, or a field that is accessed with normal locking; 
+* you can put it into a concurrent collection
 
 ## volatile:
 
