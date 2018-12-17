@@ -1,0 +1,30 @@
+Deadlock:
+
+two or more threads are waiting for each other to release the resource they need (lock) and get stuck for infinite time, the situation is called deadlock
+
+
+Detect Deadlock:
+1. code analysis, nested synchronized block
+2. VisualVM on thread dump
+
+Avoid Deadlock:
+
+1. Avoid acquiring more than one lock at a time
+2. Shrink synchronized blocks to avoid multiple locking
+3. Use an ordering to acquire locks in a fixed sequence
+
+
+
+*** from Programming in Scala (Martin Odersky)
+
+Java’s threading model is built around shared memory and locking,
+a model that is often difficult to reason about, especially as systems scale up
+in size and complexity. It is hard to be sure you don’t have a race condition
+or deadlock lurking—something that didn’t show up during testing, but
+might just show up in production. 
+
+Scala also offers an additional
+library that essentially implements Erlang’s actor model.
+Actors are concurrency abstractions that can be implemented on top of
+threads. They communicate by sending messages to each other. An actor can
+perform two basic operations, message send and receive
