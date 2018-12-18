@@ -33,6 +33,11 @@ It is not sufficient to synchronize only the write method! Synchronization is no
 
 ## inside a synchronized region, do not invoke a method(alien) that is designed to be overridden
 
+## CopyOnWriteArrayList
+* perfect for observer lists, which are rarely modified and often traversed
+* iterator with snapshot of internal data/**remove**() is unSupportedOperationException
+
+
 ***
 
 from Programming in Scala (Martin Odersky)
