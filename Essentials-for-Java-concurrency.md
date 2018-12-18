@@ -37,7 +37,7 @@ It is not sufficient to synchronize only the write method! Synchronization is no
 * perfect for observer lists, which are rarely modified and often traversed
 * iterator with snapshot of internal data/**remove**() is unSupportedOperationException
 
-
+## various techniques to achieve high concurrency, such as lock splitting, lock striping, and nonblocking concurrency control
 ***
 
 from Programming in Scala (Martin Odersky)
