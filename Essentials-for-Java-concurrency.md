@@ -31,6 +31,8 @@ It is not sufficient to synchronize only the write method! Synchronization is no
 
 ## communication effects OR mutual exclusion (atomicity)?
 
+## inside a synchronized region, do not invoke a method(alien) that is designed to be overridden
+
 ***
 
 from Programming in Scala (Martin Odersky)
