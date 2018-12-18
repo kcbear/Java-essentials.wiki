@@ -29,7 +29,7 @@ in Java 64-bit, long and double values were treated as two 32-bit values. a 64-b
 ## liveness(deadlock) and safety failure(wrong result)
 * It is not sufficient to synchronize only the write method! Synchronization is not guaranteed to work unless both read and write operations are synchronized. Not only does synchronization prevent threads from observing an object in an inconsistent state, but it ensures that each thread entering a synchronized method or block sees the effects of all previous modifications that were guarded by the same lock
 * communication effects OR mutual exclusion (atomicity)?
-* inside a synchronized region, do not invoke a method(alien) that is designed to be overridden
+* inside a synchronized region, **do not invoke a method(alien)** that is designed to be overridden
 
 ## CopyOnWriteArrayList
 * perfect for observer lists, which are rarely modified and often traversed
