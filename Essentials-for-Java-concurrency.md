@@ -49,6 +49,9 @@ If no threads are available, a new one is created. If a server is so heavily loa
 * **CountDownLatch/ /Semaphore**/CyclicBarrier/Exchanger/Phaser
 * thread starvation deadlock
 
+## wait and notify
+* must be invoked inside a synchronized region that locks the object on which it is invoked
+* Always use the wait loop idiom to invoke the wait method; never invoke it outside of a loop
 
 
 ***
