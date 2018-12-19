@@ -46,7 +46,8 @@ If no threads are available, a new one is created. If a server is so heavily loa
 
 ## Synchronizers 
 * objects that enable threads to wait for one another, allowing them to coordinate their activities.
-* **CountDownLatch/Semaphore**/CyclicBarrier/Exchanger/Phaser
+* **CountDownLatch/ /Semaphore**/CyclicBarrier/Exchanger/Phaser
+* thread starvation deadlock
 
 
 
