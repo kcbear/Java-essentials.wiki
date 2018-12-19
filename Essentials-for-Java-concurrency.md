@@ -44,6 +44,11 @@ in Java 64-bit, long and double values were treated as two 32-bit values. a 64-b
 
 If no threads are available, a new one is created. If a server is so heavily loaded that all of its CPUs are fully utilized and more tasks arrive, more threads will be created
 
+## Synchronizers 
+* objects that enable threads to wait for one another, allowing them to coordinate their activities.
+* **CountDownLatch/Semaphore**/CyclicBarrier/Exchanger/Phaser
+
+
 
 ***
 
