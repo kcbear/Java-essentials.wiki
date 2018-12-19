@@ -22,6 +22,7 @@ will not be stored in the local cache of a thread. Instead, each thread will acc
 
 ## thread safety:
 One is execution control, and the other one is memory visibility. 
+* Immutable (String)/Unconditionally thread-safe (Concurrent HashMap)/Conditionally thread-safe (iterators of Collections.synchronized)/Not thread-safe (HashMap)
 
 ## long and double  "Nonatomic 64-bit operations."
 in Java 64-bit, long and double values were treated as two 32-bit values. a 64-bit write operation is basically performed as two separate 32-bit operation
