@@ -1,1 +1,3 @@
-TBD
+# Initiative
+
+Blockchain/CQRS/OMS
