@@ -1,3 +1,3 @@
 # Initiative
 
-Blockchain/CQRS/OMS
+A index page for multiple Java topics
