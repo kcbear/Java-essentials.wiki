@@ -1,1 +1,1 @@
-Welcome to the ChainForger wiki!
+Welcome to the Java-essentials wiki!
