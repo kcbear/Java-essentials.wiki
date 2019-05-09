@@ -30,3 +30,4 @@ Map m = Collections.synchronizedMap(new HashMap());
 
 }
  
+8. when the Entries in a linked list reaches 8 (MIN_TREEIFY_CAPACITY;), it converts the linked list to a Balanced Tree
