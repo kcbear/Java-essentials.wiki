@@ -15,3 +15,5 @@
 12.1. to move them to another bigger size map when Load factor threshold is reached. 
 
 12.2. when there are too many key collisions [Only after Java 8 as: These TreeBins use a balanced tree to hold nodes (a specialized form of red-black trees), bounding search time to O(log N). ]
+
+13. https://dzone.com/articles/java-8-concurrenthashmap-atomic-updates
