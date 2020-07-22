@@ -1,0 +1,2 @@
+https://github.com/tools4j/elara
+Elara makes uses direct buffers as defined by the agrona library. For this reason elara applications are perfectly suited to integrate with SBE and aeron UDP/IPC messaging.
