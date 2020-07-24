@@ -15,6 +15,11 @@ SBE definition:
 
         <data name="model" id="19" type="varStringEncoding"/>
 
+    <composite name="varStringEncoding" description="Variable length UTF-8 String.">
+        <type name="length" primitiveType="uint32" maxValue="1073741824"/>
+        <type name="varData" primitiveType="uint8" length="0" characterEncoding="UTF-8"/>
+    </composite>
+
 Encode/Write to SBE:
 
         // An exception will be raised if the string length is larger than can be encoded in the varDataEncoding field
