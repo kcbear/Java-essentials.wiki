@@ -13,7 +13,7 @@ Read from buffer from variable length:
 
 SBE definition:
 
-        <data name="manufacturer" id="18" type="varStringEncoding"/>
+        <data name="model" id="19" type="varStringEncoding"/>
 
 Encode/Write to SBE:
 
@@ -48,4 +48,28 @@ Decode SBE:
         for (int i = 0, size = EngineEncoder.manufacturerCodeLength(); i < size; i++)
         {
             sb.append((char)engine.manufacturerCode(i));
+        }
+---
+Definition:
+
+        <group name="fuelFigures" id="10" dimensionType="groupSizeEncoding">
+            <field name="speed" id="11" type="uint16"/>
+            <field name="mpg" id="12" type="float"/>
+            <data name="usageDescription" id="200" type="varAsciiEncoding"/>
+        </group>
+
+Encode:
+
+        car.fuelFiguresCount(3)
+            .next().speed(30).mpg(35.9f).usageDescription("Urban Cycle")
+            .next().speed(55).mpg(49.0f).usageDescription("Combined Cycle")
+            .next().speed(75).mpg(40.0f).usageDescription("Highway Cycle");
+
+Decode:
+
+            for (final CarDecoder.FuelFiguresDecoder fuelFigures : car.fuelFigures())
+        {
+            sb.append("\ncar.fuelFigures.speed=").append(fuelFigures.speed());
+            sb.append("\ncar.fuelFigures.mpg=").append(fuelFigures.mpg());
+            sb.append("\ncar.fuelFigures.usageDescription=").append(fuelFigures.usageDescription());
         }
