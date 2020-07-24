@@ -13,6 +13,7 @@ Read from buffer from variable length:
 
 SBE definition:
 
+        <data name="manufacturer" id="18" type="varStringEncoding"/>
         <data name="model" id="19" type="varStringEncoding"/>
 
     <composite name="varStringEncoding" description="Variable length UTF-8 String.">
@@ -30,6 +31,8 @@ Encode/Write to SBE:
 
 Decode/Read from SBE:
 
+
+        sb.append("\ncar.manufacturer=").append(car.manufacturer());
         sb.append("\ncar.model=").append(
             new String(buffer, 0, car.getModel(buffer, 0, buffer.length), CarEncoder.modelCharacterEncoding()));
 
