@@ -1,3 +1,5 @@
+Elara/chronicle/Agorna Direct buffer, https://github.com/tools4j/elara
+
 +:
 
 1. very loosely coupled parallel style which provides excellent horizontal scalability and resilience to systems failure.
