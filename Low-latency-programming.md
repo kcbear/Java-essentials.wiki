@@ -15,6 +15,9 @@ ReconnectSessionFactory.create + sessionstatuslistener(implement stuff with your
 warmup aeron stream
 
 ## numerical operations
+t o o l s 4 j/org.decimal 4 j
+
+fromDoubleToLong()
 
 
 
