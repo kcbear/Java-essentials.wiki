@@ -1,3 +1,7 @@
+## Box types and Object
+in logging, use log4j Unbox.box() to append in logline to avoid boxing primitives create object
+
+
 ## transport
 Aeron stream
 publication: shared memory - colocation/UDP - multi destination invocation/multicast - 1 shot but might overwhelm network ring
