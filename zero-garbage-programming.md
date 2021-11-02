@@ -1,5 +1,7 @@
-https://github.com/tools4j/elara
-Elara makes uses direct buffers as defined by the agrona library. For this reason elara applications are perfectly suited to integrate with SBE and aeron UDP/IPC messaging.
+decimal 4j
+
+https://github.com/tools 4j/e lara
+E lara makes uses direct buffers as defined by the agrona library. For this reason e lara applications are perfectly suited to integrate with SBE and aeron UDP/IPC messaging.
 
 https://mechanical-sympathy.blogspot.com/2014/05/simple-binary-encoding.html
 ...applications that spend significantly more CPU time parsing and transforming XML and JSON than executing business logic. 
