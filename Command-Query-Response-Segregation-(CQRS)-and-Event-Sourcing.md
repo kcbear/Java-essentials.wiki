@@ -1,4 +1,4 @@
-Elara/chronicle/Agorna Direct buffer, https://github.com/tools4j/elara
+E lara/chronicle/Agorna Direct buffer, https://github.com/tools4j/e lara
 
 +:
 
