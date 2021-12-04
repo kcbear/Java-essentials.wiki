@@ -16,4 +16,8 @@
 
 12.2. when there are too many key collisions [Only after Java 8 as: These TreeBins use a balanced tree to hold nodes (a specialized form of red-black trees), bounding search time to O(log N). ]
 
+
+https://programmer.help/blogs/exploration-of-concurrenthashmap-principle-for-java-concurrent-programming-notes.html
+
+ConcurrentHashMap will only increase the size of the chain table array in the Segment. This benefit is that the expansion process does not require rehash for the entire ConcurrentHashMap, but only rehash the elements in the Segment once.That's it.
 13. https://dzone.com/articles/java-8-concurrenthashmap-atomic-updates
